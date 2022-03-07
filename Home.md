@@ -19,3 +19,8 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 
 (1) Valitse asennnettavat sovellukset "Suorita kaikki paikallisena".
 (2) Valintojen jälkeen painetaan `Asenna`-painiketta. 
+
+### GitHub Desktop
+Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sovelluksen käyttöliittymä näyttää seuraavalta:
+
+ ![GiftHub ohjelman käyttöliittymä](https://github.com/TimoKuukka/Testirepo/blob/main/docs/pictures/GitHubDesktop.png) 
