@@ -17,7 +17,7 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 
  ![Officen asennusvalinnat](https://github.com/TimoKuukka/Testirepo/blob/main/docs/pictures/OfficeValinnat.png) 
 
-(1) Valitse asennnettavat sovellukset "Suorita kaikki paikallisena".
+(1) Valitse asennnettavat sovellukset "Suorita kaikki paikallisena". <br>
 (2) Valintojen jälkeen painetaan `Asenna`-painiketta. 
 
 ### GitHub Desktop
