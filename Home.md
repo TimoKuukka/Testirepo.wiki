@@ -24,3 +24,10 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sovelluksen käyttöliittymä näyttää seuraavalta:
 
  ![GiftHub ohjelman käyttöliittymä](https://github.com/TimoKuukka/Testirepo/blob/main/docs/pictures/GitHubDesktop.png) 
+
+(1) Luettelo muuttuneista tiedostoista
+(2) Painike, jolla muuttuneeet tiedostot siirretään versionhallintaan.
+(3) Repositorin avaaminen resurssien hallinnassa.
+(4) Etärepositorion avaaminen
+(5, 6) Etäreposirorien päivitys
+(7) Valikkoriviltä voi avata muita repositorioita ja tehdä tyypillisempiä muokkauksia.
