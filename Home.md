@@ -25,7 +25,7 @@ Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sov
 
  ![GiftHub ohjelman käyttöliittymä](https://github.com/TimoKuukka/Testirepo/blob/main/docs/pictures/GitHubDesktop.png) 
 
-(1) Luettelo muuttuneista tiedostoista
+(1) Luettelo muuttuneista tiedostoista <br>
 (2) Painike, jolla muuttuneeet tiedostot siirretään versionhallintaan.
 (3) Repositorin avaaminen resurssien hallinnassa.
 (4) Etärepositorion avaaminen
