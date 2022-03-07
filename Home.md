@@ -29,5 +29,5 @@ Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sov
 (2) Painike, jolla muuttuneeet tiedostot siirretään versionhallintaan. <br>
 (3) Repositorin avaaminen resurssien hallinnassa. <br>
 (4) Etärepositorion avaaminen. <br>
-(5, 6) Etäreposirorien päivitys. <br>
+(5, 6) Etärepositorien päivitys. <br>
 (7) Valikkoriviltä voi avata muita repositorioita ja tehdä tyypillisempiä muokkauksia. <br>
