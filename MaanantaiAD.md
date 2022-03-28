@@ -43,4 +43,9 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-´´´
+```
+
+## DNS-Palvelin
+AD:n asennus lisää automaattisesti DNS-roolin ja tekee tarvittavat vyöhykkeet (zone) ja auktorisoi DNS-palvelimen AD-palveluun.
+DNS forwarders-palvelimet määritellään käsin. WMWare-ympäristössä esimmäinen Forwarder-palvelin on WMWaren DNS-Palvelin.`192.168.196.2`
+
