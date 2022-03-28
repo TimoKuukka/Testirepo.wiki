@@ -11,3 +11,18 @@ NetBIOS-toimialue | MAANANTAI
 IP-osoite | 192.168.196.70 /24
 Reititin (default gateaway) | 192.168.196.2
 Ensisijainen DNS-palvelin | 127.0.0.1
+
+# Palvelinroolit
+Palvelimeen asennettiin seuraavat roolit:
+* Active Directrory Services (ADDS)
+* DNS Server
+
+Roolien asennuksen yhteydessä lisättiin niihin liittyvät hallintatyökalut
+
+Roolien lisäysasetukset on määritelty seuraavassa XML-tiedostossa
+
+[ADrooli.xml](https://github.com/TimoKuukka/Testirepo/blob/main/ADasetukset.xml)
+
+``` xml 
+
+´´´
