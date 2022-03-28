@@ -42,4 +42,4 @@ Tarvittavat hakusanat:
 * DNS
 * DHCP
 
-
+![image](https://user-images.githubusercontent.com/101090056/160381267-d02c235f-b163-46b4-a6a3-84fd4b2e07ec.png)
