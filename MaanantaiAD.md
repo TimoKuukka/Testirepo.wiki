@@ -7,4 +7,7 @@ Käyttöjärjestelmänä on Windows 2019 Server 64 bit ja siihen asennittiin gra
 |---|---|
 Konenimi (host) | MaanantaiAD
 Toimialue (domain) | maanantai.intra
-IP-osoite | 192.168.196.70
+NetBIOS-toimialue | MAANANTAI
+IP-osoite | 192.168.196.70 /24
+Reititin (default gateaway) | 192.168.196.2
+Ensisijainen DNS-palvelin | 127.0.0.1
