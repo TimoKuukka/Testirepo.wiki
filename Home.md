@@ -31,3 +31,15 @@ Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sov
 (4) Etärepositorion avaaminen. <br>
 (5, 6) Etärepositorien päivitys. <br>
 (7) Valikkoriviltä voi avata muita repositorioita ja tehdä tyypillisempiä muokkauksia. <br>
+
+## Pääkäyttötyökalut 
+Hakemisto-, DNS ja DHCP-palvelimen hallinta voidaan tehdä työasemasta käsin. Tämä edellyttää RSAT-sovelluksen asentamisen (Remote Server Administration Tools) Paketti on ladattavissa [Microsoft lataussivulta](https://www.microsoft.com/en-us/download/details.aspx?id=45520).
+Työkalun käyttöönotto [täältä](https://docs.microsoft.com/en-us/troubleshoot/windows-server/system-management-components/remote-server-administration-tools#rsat-for-windows-10-version-1809-or-later-versions).
+
+Tarvittavat hakusanat:
+
+* Remote -> AD-työkalut
+* DNS
+* DHCP
+
+
