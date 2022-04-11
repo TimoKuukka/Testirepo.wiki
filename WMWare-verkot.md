@@ -6,3 +6,6 @@ Nat-verkon koneet liikennöivät Internettiin käyttämällä oikean koneen IP-o
 
 ![WMWare NAT-verkko](https://github.com/TimoKuukka/Testirepo/blob/main/docs/pictures/VMWareNatVerkko.png)
 
+# NAT-verkko ilman WMWare DHCP-palvelua
+Koulussa on valmiiksi rakennettu verkko VMNet 9, jossa on NAT-palvelu, mutta ei DHCP-palvelinta, jolloin siihen voi rakentaa oman DHCP-palvelimen. Verkko käyttää osoitesarjaa `192.168.192.0/24`
+
