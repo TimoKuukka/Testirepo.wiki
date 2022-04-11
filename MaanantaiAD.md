@@ -50,7 +50,7 @@ AD:n asennus lisää automaattisesti DNS-roolin ja tekee tarvittavat vyöhykkeet
 DNS forwarders-palvelimet määritellään käsin. WMWare-ympäristössä esimmäinen Forwarder-palvelin on WMWaren DNS-Palvelin.`192.168.196.2`
 
 ## DHCP-Palvelin
-Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IPv4 asetuksille. IPv6 asetuksia ei jaeta. Palvelin jakaa osoitteita väliltä `192.168.192.128 - 192.168.192.250`
+Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IPv4 asetuksille. IPv6 asetuksia ei jaeta. Palvelin jakaa osoitteita väliltä 192.168.192.128 - 192.168.192.250
 
 IPv4 asetukset (Scope options) ilmenevät seuraavasta taulukosta:
 
