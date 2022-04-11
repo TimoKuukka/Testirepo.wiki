@@ -47,7 +47,23 @@ Install-ADDSForest `
 
 ## DNS-Palvelin
 AD:n asennus lisää automaattisesti DNS-roolin ja tekee tarvittavat vyöhykkeet (zone) ja auktorisoi DNS-palvelimen AD-palveluun.
-DNS forwarders-palvelimet määritellään käsin. WMWare-ympäristössä esimmäinen Forwarder-palvelin on WMWaren DNS-Palvelin.`192.168.196.2`
+DNS forwarders-palvelimet määritellään käsin. WMWare-ympäristössä esimmäinen Forwarder-palvelin on WMWaren DNS-Palvelin.`192.168.192.2`
+
+### Maanantai.intran DNS-tietueet
+
+Maanantai.intra-toimialueen DNS-palvelin on dynaaminen DNS-palvelin, jonka tiedot päivittyvät AD:n konetietojen perusteella. Windows-verkkoon kuulumattomat koneet on lisätty manuaalisesti. Vyöhyketiedot ovat seuraavassa taulukossa: 
+
+| Name | Type | Data | Timestamp |
+| --- | --- | --- | --- |
+maanantai.intra | Start of Authority (SOA) | [28], maanantaiad.maanantai.intra., hostmaster.maanantai.intra. | static
+maanantai.intra | Name Server (NS) | maanantaiad.maanantai.intra. | static
+maanantai.intra | Host (A) | 192.168.192.70 | dynamic
+maanantaiad | Host (A) | 192.168.192.70 | static
+vmware-dns | Host (A) | 192.168.192.2 | static
+vmware-gateaway | Alias (CNAME) | vmware-dns.maanantai.intra. | static
+wmware-nat-server | Alias (CNAME) | wmware-dns.maanantai.intra. | static
+ws1maanantai | Host (A) | 192.168.192.128 | dynamic
+
 
 ## DHCP-Palvelin
 Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IPv4 asetuksille. IPv6 asetuksia ei jaeta. Palvelin jakaa osoitteita väliltä 192.168.192.128 - 192.168.192.250
